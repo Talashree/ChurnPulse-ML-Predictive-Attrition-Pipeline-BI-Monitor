@@ -1,0 +1,35 @@
+Category,Name,Value
+Evaluation_Metric,Accuracy,0.7864
+Evaluation_Metric,Precision,0.6237
+Evaluation_Metric,Recall,0.492
+Evaluation_Metric,ROC_AUC,0.8251
+Feature_Importance,TotalCharges,0.1921
+Feature_Importance,tenure,0.1747
+Feature_Importance,MonthlyCharges,0.1684
+Feature_Importance,PaymentMethod_Electronic check,0.0388
+Feature_Importance,InternetService_Fiber optic,0.0386
+Feature_Importance,Contract_Two year,0.0302
+Feature_Importance,gender_Male,0.0283
+Feature_Importance,OnlineSecurity_Yes,0.0282
+Feature_Importance,PaperlessBilling_Yes,0.0256
+Feature_Importance,Partner_Yes,0.0233
+Feature_Importance,TechSupport_Yes,0.0222
+Feature_Importance,Contract_One year,0.0217
+Feature_Importance,OnlineBackup_Yes,0.0214
+Feature_Importance,SeniorCitizen,0.0205
+Feature_Importance,MultipleLines_Yes,0.02
+Feature_Importance,Dependents_Yes,0.0198
+Feature_Importance,DeviceProtection_Yes,0.019
+Feature_Importance,StreamingTV_Yes,0.0179
+Feature_Importance,StreamingMovies_Yes,0.0173
+Feature_Importance,PaymentMethod_Credit card (automatic),0.0136
+Feature_Importance,PaymentMethod_Mailed check,0.0128
+Feature_Importance,DeviceProtection_No internet service,0.0081
+Feature_Importance,OnlineSecurity_No internet service,0.0059
+Feature_Importance,TechSupport_No internet service,0.0057
+Feature_Importance,OnlineBackup_No internet service,0.0055
+Feature_Importance,StreamingTV_No internet service,0.0049
+Feature_Importance,PhoneService_Yes,0.0047
+Feature_Importance,InternetService_No,0.0044
+Feature_Importance,MultipleLines_No phone service,0.0037
+Feature_Importance,StreamingMovies_No internet service,0.0027
